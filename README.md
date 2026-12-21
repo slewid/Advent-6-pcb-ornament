@@ -9,13 +9,14 @@ This is a 555 LED Chaser with 10 flashing LEDs in a sequence. The LEDs are drive
 <img width="718" height="585" alt="image" src="https://github.com/user-attachments/assets/f6c46e79-4e61-45ca-8b8d-d22548450043" />
 
 ### BOM:
- - 10 LEDs
- - 1 470 ohm resistor
- - 1 555 timer
- - 1 4017 IO expander
- - 1 50k ohm potentiometer
- - 1 1x2 pin header
- - 1 0.01 uF capacitor
- - 1 1uF polarised capacitor
- - 1 1k ohm resistor
+ - 10 LEDs $0.80
+ - 1 470 ohm resistor $0.10
+ - 1 555 timer $0.59
+ - 1 4017 IO expander $1.39
+ - 1 50k ohm potentiometer $1.85
+ - 1 1x2 pin header $0.27
+ - 1 0.01 uF capacitor $3.00
+ - 1 1uF polarised capacitor $0.10
+ - 1 1k ohm resistor $0.10
  - PCB $4
+ - total $12.20
