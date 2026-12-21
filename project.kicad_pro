@@ -115,8 +115,8 @@
         "pth_inside_courtyard": "error",
         "shorting_items": "error",
         "silk_edge_clearance": "warning",
-        "silk_over_copper": "warning",
-        "silk_overlap": "warning",
+        "silk_over_copper": "ignore",
+        "silk_overlap": "ignore",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
@@ -665,7 +665,7 @@
         "uuid": "a266f8dc-cebf-44a3-82bf-df5367750850"
       }
     ],
-    "used_designators": "#PWR1-11,C1-3,D1-11,J1-2,R1-2,RV1,U1-2",
+    "used_designators": "#PWR1-12,C1-3,D1-11,J1-2,R1-2,RV1,U1-2",
     "variants": []
   },
   "sheets": [
